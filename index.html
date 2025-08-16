@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Azri</title>
+  <link rel="stylesheet" href="./index.css" />
+  <!-- icon -->
+   <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+</head>
+<body>
+
+  <nav class="nav">
+    <span class="logo">Azri Ramadhan</span>
+
+    <div class="nav-item">
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="skills.html">Skills</a></li>
+      </ul> 
+    </div>
+  
+     <div class="toggle-container">
+    <button class="toggle" onclick="toggleMode()">Ganti Mode</button>
+     </div>
+
+<div class="social-buttons">
+  <a href="https://wa.me/62881025135598" target="_blank">
+    <button class="btn-contact">Contact Me</button>
+  </a>
+
+  <a href="https://instagram.com/zhhraan_" target="_blank" class="instagram-icon">
+    <i class="ri-instagram-line"></i>
+  </a>
+
+  <a href="https://www.tiktok.com/@saturnusseu?_t=ZS-8yiGBTj4v9p&_r=1" target="_blank" class="tiktok-icon">
+    <i class="ri-tiktok-line"></i>
+  </a>
+</div>
+
+  
+  </nav>
+
+  
+    <main class="hero-section">
+        <div class="hi-btn">
+            Halo, Azri
+        </div>
+        <div class="desc-section">
+            Saya adalah seorang Backend Developer Berasal dari Indonesia
+        </div>
+        <button class="touch-btn">Get Touch</button>
+    </main>
+
+    <div class="about-section">
+        <h4 class="title">About Me</h4>
+        <div class="about-content">
+            <div class="desc-about">
+                <p>
+                  Saya adalah seorang siswa dari SMK Taruna Bhakti, di SMK Taruna Bhakti saya mengambil jurusan RPL, alasan saya mengambil jurusan ini di karenakan saya mempunyai cita-cita untuk menjadi ProGammer
+                </p>
+            </div>
+            <img src="azri.jpg" alt="" width="400px" height="400px">
+        </div>
+    </div>
+
+     <footer>
+  <p>My Copyright</p>
+     </footer>
+
+    <script>
+    
+    document.body.classList.add("light-mode");
+
+    function toggleMode() {
+      document.body.classList.toggle("light-mode");
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+
+</body>
+</html>
